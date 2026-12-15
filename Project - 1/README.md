@@ -79,7 +79,7 @@ Enabled auditing for both successful and failed logon events.
 
 Command used:
 
-<img src="Project-1"/logon-auditpolicy.png" alt="Brute Force Detection Alert" width="700">
+<img src="Project-1"/logon-auditpolicy.png" width="400">
 
 ### 2. Create a Dedicated Test Account
 
