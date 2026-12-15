@@ -89,9 +89,7 @@ Created a local Windows account named `SOC_LabUser` to generate controlled authe
 
 Verified the account using:
 
-```powershell
-Get-LocalUser -Name "SOC_LabUser"
-```
+
 
 ### 3. Generate Authentication Events
 
