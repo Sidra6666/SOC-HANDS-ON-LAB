@@ -79,7 +79,9 @@ Enabled auditing for both successful and failed logon events.
 
 Command used:
 
-<img src="Project-1"/logon-auditpolicy.png" width="400">
+<p align="center">
+  <img src="Project%20-%201/logon-auditpolicy.png" alt="Windows Logon Audit Policy" width="600">
+</p>
 
 ### 2. Create a Dedicated Test Account
 
