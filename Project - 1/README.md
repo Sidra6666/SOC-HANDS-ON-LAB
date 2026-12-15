@@ -125,14 +125,14 @@ Created and executed:
 `Detect-BruteForce.ps1`
 
 Execution command:
-
-
-
+```powershell
+powershell.exe -ExecutionPolicy Bypass -File "$env:USERPROFILE\Desktop\SOC-Lab\Detect-BruteForce.ps1"
+```
 ## Detection Results
 
 The detection script successfully identified five controlled failed authentication attempts within the configured five-minute window.
 
- <p> <img src="BruteForce_Detection.png" width="400"> </p> 
+ <p> <img src="BruteForce_Detection.png" width="900"> </p> 
  
 **Observed alert:**
 
