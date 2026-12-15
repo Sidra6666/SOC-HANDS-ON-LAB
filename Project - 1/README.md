@@ -80,7 +80,7 @@ Enabled auditing for both successful and failed logon events.
 Command used:
 
 
-  <img src="logon-auditpolicy.png" alt="Windows Logon Audit Policy" width="600">
+ <p> <img src="logon-auditpolicy.png" alt="Windows Logon Audit Policy" width="600"> </p> 
 
 
 ### 2. Create a Dedicated Test Account
@@ -89,15 +89,15 @@ Created a local Windows account named `SOC_LabUser` to generate controlled authe
 
 Verified the account using:
 
-
+```powershell
+Get-LocalUser -Name "SOC_LabUser"
+```
 
 ### 3. Generate Authentication Events
 
 Used the Windows `runas` command to perform controlled authentication tests.
 
-```powershell
-runas /user:DESKTOP-PB39SDT\SOC_LabUser "cmd.exe"
-```
+ <p> <img src="authenticate-events.png" width="600"> </p> 
 
 Incorrect credentials generated failed authentication events.
 
@@ -126,9 +126,8 @@ Created and executed:
 
 Execution command:
 
-```powershell
-powershell.exe -ExecutionPolicy Bypass -File "$env:USERPROFILE\Desktop\SOC-Lab\Detect-BruteForce.ps1"
-```
+ <p> <img src="BruteForce-Detection" width="600"> </p> 
+
 
 ## Detection Results
 
@@ -150,22 +149,6 @@ Time Window: 5 minutes
 The source IP `::1` represents the IPv6 loopback address, indicating that the authentication attempts originated locally from the lab workstation.
 
 This was a controlled simulation and not an actual external attack.
-
-## Screenshots & Evidence
-
-Screenshots captured directly from Windows PowerShell will be added below.
-
-### 1. Windows Logon Auditing Configuration
-
-![Windows Logon Auditing](Evidence/Logon-Audit-Policy.png)
-
-### 2. Authentication Event Collection
-
-![Windows Authentication Events](Evidence/Authentication-Events.png)
-
-### 3. Brute-Force Detection Alert
-
-![Brute Force Detection](Evidence/BruteForce-Detection.png)
 
 ## Key Skills Demonstrated
 
