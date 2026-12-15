@@ -131,7 +131,9 @@ Execution command:
 ## Detection Results
 
 The detection script successfully identified five controlled failed authentication attempts within the configured five-minute window.
- <p> <img src="BruteForce-Detection.png" width="600"> </p> 
+
+ <p> <img src="BruteForce_Detection.png" width="400"> </p> 
+ 
 **Observed alert:**
 
 ```text
